@@ -2,6 +2,7 @@
 
 - [Start here](Home)
 - [The whole system](Stack-map)
+- [About and topic slugs](https://github.com/auraofintelligence/aura-disaster-resilience/blob/main/ABOUT.md)
 - [First choices](First-review)
 - [All-weather design](All-weather-design)
 - [Questions](Question-register)
