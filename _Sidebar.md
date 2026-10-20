@@ -7,6 +7,7 @@
 - [Questions](Question-register)
 - [Progress](Progress)
 - [People decide](Human-review)
+- [Professional review](Professional-review)
 - [AI assistant jobs](Agent-work)
 - [Connections](Ecosystem)
 - [Agreed direction](Constraints)
