@@ -47,14 +47,14 @@ Start with a connected service demonstration using sample records at three logic
 
 The fingerprint below identifies this exact proposal and its supporting files. A changed proposal gets a fresh fingerprint and review. A person may approve, request changes or reject it. [How reviews work](Human-review).
 
-`0d939a878706fcc00dc0e4d15bd362ca7cf471893815a2461b663a40b71f6dfd`
+`aa69e4c5e69acb2d200d90c6c875843096d5f1266743207909ca3ca9a7b7d7fa`
 
-Evidence fingerprint: `8584788aaf50b47dfdd4b65dc285d51d8cd520d515bd9933ca59b31e532f9a89`.
+Evidence fingerprint: `c34b45c7ca22df0c368239e6b7a5306d98c124083aac3c1092acabd4a825de3b`.
 
 For approval, the named person posts this line in the linked GitHub issue after reading the proposal:
 
 ```text
-HITL APPROVE D-003 0d939a878706fcc00dc0e4d15bd362ca7cf471893815a2461b663a40b71f6dfd scope=prototype_service
+HITL APPROVE D-003 aa69e4c5e69acb2d200d90c6c875843096d5f1266743207909ca3ca9a7b7d7fa scope=prototype_service
 Conditions: none
 ```
 

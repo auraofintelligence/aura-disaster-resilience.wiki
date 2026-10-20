@@ -44,14 +44,14 @@ Use the linked wiki as the reading and question map, GitHub issues for review co
 
 The fingerprint below identifies this exact proposal and its supporting files. A changed proposal gets a fresh fingerprint and review. A person may approve, request changes or reject it. [How reviews work](Human-review).
 
-`213d0acfcf0826ac5acad07ca1ad726997cf06fc3d76ea6d7a717f033ca0faa9`
+`840da54405c3dc179949e8601154c80b6a3fa6c52b4b7cdc41cf636292a79397`
 
-Evidence fingerprint: `11d239438257bd2d7c7ae8e39bb59f659b8a76bfaa67a87eda6e55de4597a229`.
+Evidence fingerprint: `659587d274e51db04bc2decb916ae35cfb256992a90fa9836857168bee558ffb`.
 
 For approval, the named person posts this line in the linked GitHub issue after reading the proposal:
 
 ```text
-HITL APPROVE D-001 213d0acfcf0826ac5acad07ca1ad726997cf06fc3d76ea6d7a717f033ca0faa9 scope=working_method
+HITL APPROVE D-001 840da54405c3dc179949e8601154c80b6a3fa6c52b4b7cdc41cf636292a79397 scope=working_method
 Conditions: none
 ```
 

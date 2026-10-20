@@ -46,14 +46,14 @@ Develop coordinated designs for a sheltered arcade demonstrator, an operational 
 
 The fingerprint below identifies this exact proposal and its supporting files. A changed proposal gets a fresh fingerprint and review. A person may approve, request changes or reject it. [How reviews work](Human-review).
 
-`e59ce2610daed8df0c6fe0645647bf3e5c4fa96c1a400eb494add8a94617da6c`
+`a0e062e4e6836f49237896c10ed10e3585c6f4b5582828af5d0f45fedb7c4564`
 
-Evidence fingerprint: `2c4c9ec740ca1685bcc1faf881e4da22ba8ea92e9adba1626a9fe237682f548e`.
+Evidence fingerprint: `e78e8eec85b77641be9a89dfc0876584e80685cb800649c47c642cf33786c742`.
 
 For approval, the named person posts this line in the linked GitHub issue after reading the proposal:
 
 ```text
-HITL APPROVE D-002 e59ce2610daed8df0c6fe0645647bf3e5c4fa96c1a400eb494add8a94617da6c scope=design_brief
+HITL APPROVE D-002 a0e062e4e6836f49237896c10ed10e3585c6f4b5582828af5d0f45fedb7c4564 scope=design_brief
 Conditions: none
 ```
 
