@@ -1,0 +1,32 @@
+**Aura Disaster Resilience**
+
+- [Start here](Home)
+- [The whole system](Stack-map)
+- [First choices](First-review)
+- [All-weather design](All-weather-design)
+- [Questions](Question-register)
+- [Progress](Progress)
+- [People decide](Human-review)
+- [AI assistant jobs](Agent-work)
+- [Connections](Ecosystem)
+- [Agreed direction](Constraints)
+- [Evidence](Evidence)
+- [Source library](Source-library)
+- [Useful words](Glossary)
+- [Rights and discovery](Rights-and-discovery)
+
+**Work areas**
+
+- [Everyday service and disaster work](Domain-OPS)
+- [Weather-ready kiosks and places](Domain-PHY)
+- [Energy and backup power](Domain-ENE)
+- [Connections and messages](Domain-COM)
+- [Information people can trust](Domain-DAT)
+- [Software and device care](Domain-SW)
+- [Personal Aura and learning](Domain-AUR)
+- [Place models and practice exercises](Domain-TWIN)
+- [Community and operating responsibility](Domain-GOV)
+- [Budget and continuing support](Domain-FIN)
+- [Tests and field learning](Domain-TEST)
+- [Project connections](Domain-ECO)
+- [Working together and human review](Domain-WRK)
