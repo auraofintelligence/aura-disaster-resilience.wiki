@@ -14,6 +14,8 @@
 - [Agreed direction](Constraints)
 - [Evidence](Evidence)
 - [Source library](Source-library)
+- [AI research and prompt](Research-brief)
+- [Research sources](Research-sources)
 - [Useful words](Glossary)
 - [Rights and discovery](Rights-and-discovery)
 
