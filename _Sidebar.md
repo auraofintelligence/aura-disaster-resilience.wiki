@@ -6,6 +6,7 @@
 - [All-weather design](All-weather-design)
 - [Questions](Question-register)
 - [Progress](Progress)
+- [Working together](Working-together)
 - [People decide](Human-review)
 - [Professional review](Professional-review)
 - [AI assistant jobs](Agent-work)

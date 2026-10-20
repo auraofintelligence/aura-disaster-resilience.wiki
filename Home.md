@@ -17,6 +17,7 @@ This wiki turns that ambition into connected questions, clear jobs and reviewabl
 | [All-weather kiosk design](All-weather-design) | Work through shelter, weather exposure, cabinet design, power and maintenance. |
 | [The question register](Question-register) | Choose a question, inspect its evidence and prepare a useful answer. |
 | [AI assistant jobs](Agent-work) | Give an assistant a bounded job while other work moves alongside it. |
+| [Working together](Working-together) | Explore the proposed council, team and committee model, including XR, personal Auras, AI/SI and robotics. |
 | [Progress](Progress) | See work produced, decisions awaiting people and the next milestones. |
 | [Documents and site sources](Source-library) | Read the originals, find preserved source editions and carry the work into the next job. |
 | [People decide](Human-review) | Understand who reviews each choice and exactly what an approval covers. |
