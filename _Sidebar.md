@@ -10,6 +10,8 @@
 - [People decide](Human-review)
 - [Professional review](Professional-review)
 - [AI assistant jobs](Agent-work)
+- [Council integration](Council-integration)
+- [Council plan crosswalk](Council-plan-crosswalk)
 - [Connections](Ecosystem)
 - [Agreed direction](Constraints)
 - [Evidence](Evidence)
