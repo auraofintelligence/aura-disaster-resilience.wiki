@@ -20,7 +20,7 @@
 - [Source library](Source-library)
 - [AI research and prompt](Research-brief)
 - [Research sources](Research-sources)
-- [Useful words](Glossary)
+- [Useful words/glossary](Glossary)
 - [Rights and discovery](Rights-and-discovery)
 
 **Work areas**
