@@ -14,7 +14,7 @@
 - [Council integration](Council-integration)
 - [Council plan crosswalk](Council-plan-crosswalk)
 - [Guardian IMS and QIT Plus](Guardian-IMS)
-- [Connections](Ecosystem)
+- [Ecosystem](Ecosystem)
 - [Agreed direction](Constraints)
 - [Evidence](Evidence)
 - [Source library](Source-library)
